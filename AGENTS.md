@@ -1,6 +1,6 @@
 # ECC — Agent Instructions
 
-This is a **production-ready AI coding plugin** providing 72 specialized agents, 328 skills, 99 commands, and automated hook workflows for software development.
+This is a **production-ready AI coding plugin** providing 73 specialized agents, 329 skills, 99 commands, and automated hook workflows for software development.
 
 **Version:** 2.2.3
 
@@ -79,6 +79,7 @@ This is a **production-ready AI coding plugin** providing 72 specialized agents,
 | chief-of-staff | Multi-channel communication triage and drafting | Managing email/Slack communication workflows |
 | conversation-analyzer | Extract hook behaviors from session transcripts | Creating hooks from observed patterns |
 | marketing-agent | Campaign planning, copy creation, content calendars | Product launches, marketing campaigns |
+| social-media-manager | Platform-native posts for Telegram, VK, and Instagram with an approval gate | Writing, publishing, or scheduling social posts |
 | seo-specialist | Technical SEO audit, structured data, Core Web Vitals | Site audits, meta tag and schema issues |
 | opensource-forker | Fork projects and strip secrets for open-sourcing | Starting an open-source release |
 | opensource-sanitizer | Verify sanitized fork is release-ready | Before any public release |
@@ -202,8 +203,8 @@ Troubleshoot failures: check test isolation → verify mocks → fix implementat
 ## Project Structure
 
 ```
-agents/          — 72 specialized subagents
-skills/          — 328 workflow skills and domain knowledge
+agents/          — 73 specialized subagents
+skills/          — 329 workflow skills and domain knowledge
 commands/        — 99 slash commands
 hooks/           — Trigger-based automations
 rules/           — Always-follow guidelines (common + per-language)
