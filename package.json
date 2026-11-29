@@ -511,6 +511,7 @@
     "skills/tinystruct-patterns/",
     "skills/uncloud/",
     "skills/vite-patterns/",
+    "skills/vk-publisher/",
     "the-security-guide.md",
     "!**/__pycache__/**",
     "!**/*.pyc",

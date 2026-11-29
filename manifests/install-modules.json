@@ -861,7 +861,8 @@
         "skills/crosspost",
         "skills/x-api",
         "skills/social-publisher",
-        "skills/short-video-distribution"
+        "skills/short-video-distribution",
+        "skills/vk-publisher"
       ],
       "targets": [
         "claude",
